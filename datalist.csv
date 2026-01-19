@@ -1,0 +1,34 @@
+dataname,filepath,category,country,description
+Wind Speed 100m,datasources/Wind speed/GBR_wind-speed_100m.tif,Wind speed,GB,Wind speed raster at 100m height
+Digital Elevation Model,datasources/Slope/mergedUKDEM.tiff,Slope,GB,Merged UK DEM for slope calculation
+Airports,datasources/Airports/hotosm_gbr_airports_polygons_geojson.geojson,Airports,GB,Airport polygons from Humanitarian OpenStreetMap
+Road Network,datasources/Roads/data/,Roads,GB,OS Open Roads network (tiled by OS grid squares)
+UK Lakes,datasources/Waterways/data/uklakes_v3_6_poly.gpkg,Waterways,GB,UK lakes and water bodies polygons
+National Forest Inventory,datasources/Forest/National_Forest_Inventory_GB_2024.geojson,Forest,GB,National Forest Inventory 2024
+OS Open Greenspace,datasources/Public green spaces/OS Open Greenspace (ESRI Shape File) GB/data/GB_GreenspaceSite.shp,Public green spaces,GB,Public green spaces and parks
+Ramsar Sites,datasources/Biodiversity/Ramsar_England.geojson,Biodiversity,England,Ramsar wetland sites
+Ramsar Sites,datasources/Biodiversity/Ramsar_Scotland.geojson,Biodiversity,Scotland,Ramsar wetland sites
+Ramsar Sites,datasources/Biodiversity/Ramsar_Wales.geojson,Biodiversity,Wales,Ramsar wetland sites
+SSSI,datasources/Biodiversity/Sites_of_Special_Scientific_Interest_Units_England.geojson,Biodiversity,England,Sites of Special Scientific Interest
+SSSI,datasources/Biodiversity/Sites_of_Special_Scientific_Interest_Scotland.geojson,Biodiversity,Scotland,Sites of Special Scientific Interest
+SSSI,datasources/Biodiversity/Sites_of_Special_Scientific_Interest_Wales.geojson,Biodiversity,Wales,Sites of Special Scientific Interest
+SAC,datasources/Biodiversity/Special_Areas_of_Conservation_England.geojson,Biodiversity,England,Special Areas of Conservation
+SAC,datasources/Biodiversity/Special_Areas_of_Conservation_Scotland.geojson,Biodiversity,Scotland,Special Areas of Conservation
+SAC,datasources/Biodiversity/Special_Areas_of_Conservation_Wales.geojson,Biodiversity,Wales,Special Areas of Conservation
+SPA,datasources/Biodiversity/Special_Protection_Areas_England.geojson,Biodiversity,England,Special Protection Areas
+SPA,datasources/Biodiversity/Special_Protection_Areas_Scotland.geojson,Biodiversity,Scotland,Special Protection Areas
+SPA,datasources/Biodiversity/Special_Protection_Areas_Wales.geojson,Biodiversity,Wales,Special Protection Areas
+World Heritage Sites,datasources/World Heritage sites/england_world_heritage_sites.geojson,World Heritage sites,England,UNESCO World Heritage Sites
+World Heritage Sites,datasources/World Heritage sites/scotland_world_heritage_sites.geojson,World Heritage sites,Scotland,UNESCO World Heritage Sites
+World Heritage Sites,datasources/World Heritage sites/wales_world_heritage_sites.geojson,World Heritage sites,Wales,UNESCO World Heritage Sites
+National Parks,datasources/Landscape protection/National_Parks_England.geojson,Landscape protection,England,National Park boundaries
+National Parks,datasources/Landscape protection/National_Parks_Scotland.geojson,Landscape protection,Scotland,National Park boundaries
+National Parks,datasources/Landscape protection/National_Parks_Wales.geojson,Landscape protection,Wales,National Park boundaries
+AONB,datasources/Landscape protection/Areas_of_Outstanding_Natural_Beauty_England.geojson,Landscape protection,England,Areas of Outstanding Natural Beauty
+AONB,datasources/Landscape protection/Wales Areas of Outstanding Natural Beauty.geojson,Landscape protection,Wales,Areas of Outstanding Natural Beauty
+AONB,datasources/Landscape protection/SG_NationalScenicAreas_1998/SG_NationalScenicAreas_1998.shp,Landscape protection,Scotland,National Scenic Areas (equivalent to AONB)
+Green Belt,datasources/Landscape protection/England_Green_Belt_2024_25/England_Green_Belt_2024_25_WGS84.shp,Landscape protection,England,Green Belt boundaries 2024-25
+Listed Buildings,datasources/Listed Building/listed-buildings-england.geojson,Listed Building,England,Listed buildings locations (Grade I and II*)
+Listed Buildings,datasources/Listed Building/listed-buildings-scotland.geojson,Listed Building,Scotland,Listed buildings locations (Category A)
+Listed Buildings,datasources/Listed Building/listed-buildings-wales.geojson,Listed Building,Wales,Listed buildings locations (Grade I and II*)
+UPRN Building Locations,datasources/Building set back/osopenuprn_202601.gpkg,Building set back,GB,OS Open UPRN building address points
