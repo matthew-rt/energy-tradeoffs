@@ -36,9 +36,12 @@ Hard Constraints:
 
     - Biodiversity:
         - All Ramsar sites, plus 2km buffer around 
-        - All SPAs, plus 2km buffer 
+        - All SPAs, plus 2km buffer 1
         - All Special sites of Scientific interest
         - All Special Areas of conservation
+
+    - World Heritage sites
+        - All World Heritage sites excluded
 
 We'll then implement soft contraints, where users can select 1 of several levels (where the highest level is the most extreme protection)
 
@@ -50,10 +53,10 @@ Soft Constraints:
         - Level 3: National Parks and Areas of outstanding natural beauty protected 
         - Level 4: Green Belt protected
 
-    - Heritage protections:
-        - Level 1: 500m set back for heritage sites
-        - Level 2: 1000m set back for heritage sites
-        - Level 3: 1500m set back for heritage sites
+    - Listed Buildings:
+        - Level 1: 500m set back for listed buildings
+        - Level 2: 1000m set back for listed buildings
+        - Level 3: 1500m set back for listed buildings
 
     - Building set back:
         - slider for building set back, with levels:
