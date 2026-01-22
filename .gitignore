@@ -1,1 +1,4 @@
 datasources/*
+mapdata/*
+outputs/masks/*
+outputs/combinations/*
