@@ -62,4 +62,5 @@ Soft Constraints:
         - slider for building set back, with levels:
         250, 500, 750, 1000, 1250
 
+Finally, a constraint will be applied which removes any parcel of land which is less than 50,000m^2
 I'll need to compute every combination of these options, which should mean I have 120 different combinations to investigate.
