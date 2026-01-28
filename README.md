@@ -1,66 +1,66 @@
 # energy-tradeoffs
 
-This project aims to create a webpage where users can explore the tradeoffs at play in onshore wind  deployment.
+This project aims to create webpages where users can explore the tradeoffs at play in renewable energy deployment.
 
-First, we need to work out the maximum possible land where onshore wind could be deployed, based on the geotechnical/safety constraints below. This will result in the headline total capacity number for each region.
+## Wind
 
+The wind tradeoffs tool (`wind-tradeoffs.html`) shows the maximum possible land where onshore wind could be deployed, based on the geotechnical/safety constraints below. This results in the headline total capacity number for each region.
 
+### Geotechnical/Safety constraints:
 
-Geotechnical/Safety constraints:
-    
-    - Wind speed:
-        - Any pixel with wind speed less than 6m/s at 100 m/s excluded. 
+- Wind speed:
+    - Any pixel with wind speed less than 6m/s at 100 m/s excluded.
 
-    - Slope:
-        - Any pixel with a slope greater than 15 degrees
-    
-    - Airports:
-        - Any pixel with 2km of an airport
+- Slope:
+    - Any pixel with a slope greater than 15 degrees
 
-    
-    - Roads:
-        - Any pixel with 200m of a road
+- Airports:
+    - Any pixel with 2km of an airport
 
-    - Waterways:
-        - Waterways excluded
+- Roads:
+    - Any pixel with 200m of a road
 
-    - Forest
-        - Forest excluded plus 50m buffer
-    
-    - Public green spaces
-        - Public green spaces excluded
+- Waterways:
+    - Waterways excluded
 
-We'll then implement hard constraints (where users can either have controls on or off)
-    
-Hard Constraints:
+- Forest
+    - Forest excluded plus 50m buffer
 
-    - Biodiversity:
-        - All Ramsar sites, plus 2km buffer around 
-        - All SPAs, plus 2km buffer 1
-        - All Special sites of Scientific interest
-        - All Special Areas of conservation
+- Public green spaces
+    - Public green spaces excluded
 
-    - World Heritage sites
-        - All World Heritage sites excluded
+### Hard Constraints (users can toggle on or off):
 
-We'll then implement soft contraints, where users can select 1 of several levels (where the highest level is the most extreme protection)
+- Biodiversity:
+    - All Ramsar sites, plus 2km buffer around
+    - All SPAs, plus 2km buffer 1
+    - All Special sites of Scientific interest
+    - All Special Areas of conservation
 
-Soft Constraints:
+- World Heritage sites
+    - All World Heritage sites excluded
 
-    - Landscape protection:
-        - Level 1: No protections
-        - Level 2: National Parks protected
-        - Level 3: National Parks and Areas of outstanding natural beauty protected 
-        - Level 4: Green Belt protected
+### Soft Constraints (users can select 1 of several levels, where the highest level is the most extreme protection):
 
-    - Listed Buildings:
-        - Level 1: 500m set back for listed buildings
-        - Level 2: 1000m set back for listed buildings
-        - Level 3: 1500m set back for listed buildings
+- Landscape protection:
+    - Level 1: No protections
+    - Level 2: National Parks protected
+    - Level 3: National Parks and Areas of outstanding natural beauty protected
+    - Level 4: Green Belt protected
 
-    - Building set back:
-        - slider for building set back, with levels:
-        250, 500, 750, 1000, 1250
+- Listed Buildings:
+    - Level 1: 500m set back for listed buildings
+    - Level 2: 1000m set back for listed buildings
+    - Level 3: 1500m set back for listed buildings
 
-Finally, a constraint will be applied which removes any parcel of land which is less than 50,000m^2
-I'll need to compute every combination of these options, which should mean I have 120 different combinations to investigate.
+- Building set back:
+    - slider for building set back, with levels:
+    250, 500, 750, 1000, 1250
+
+Finally, a constraint is applied which removes any parcel of land which is less than 50,000m^2
+
+This means 240 different combinations are pre-computed.
+
+## Solar
+
+(Coming soon)
