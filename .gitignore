@@ -1,4 +1,6 @@
 datasources/*
 mapdata/*
-outputs/masks/*
-outputs/combinations/*
+wind-outputs/masks/*
+wind-outputs/combinations/*
+solar-outputs/masks/*
+solar-outputs/combinations/*
